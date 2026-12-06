@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "boardandgo": {
+      "type": "http",
+      "url": "https://boardandgo-mcp.everyai-com.workers.dev/mcp"
+    }
+  }
+}

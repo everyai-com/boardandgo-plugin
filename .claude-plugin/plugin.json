@@ -1,0 +1,20 @@
+{
+  "name": "boardandgo",
+  "version": "1.0.0",
+  "description": "Real-time flight answers in Claude: live position, gate and delay, airport weather, departures, disruption news, and should I leave for the airport now.",
+  "author": {
+    "name": "everyai-com"
+  },
+  "homepage": "https://github.com/everyai-com/boardandgo-plugin",
+  "repository": "https://github.com/everyai-com/boardandgo-plugin",
+  "license": "MIT",
+  "keywords": [
+    "flights",
+    "travel",
+    "airport",
+    "weather",
+    "mcp"
+  ],
+  "icon": "assets/icon.png",
+  "privacyPolicyUrl": "https://boardandgo-mcp.everyai-com.workers.dev/privacy"
+}
