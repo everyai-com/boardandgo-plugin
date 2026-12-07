@@ -15,6 +15,6 @@
     "weather",
     "mcp"
   ],
-  "icon": "assets/icon.png",
+  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://boardandgo-mcp.everyai-com.workers.dev/privacy"
 }
