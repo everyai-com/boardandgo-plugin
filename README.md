@@ -1,6 +1,6 @@
 # BoardAndGo for Claude
 
-Real-time flight answers: live position, gate and delay, airport weather, departures board, disruption news, and "should I leave for the airport now?".
+Real-time flight answers: live position, gate and delay, airport weather, departures board, and "should I leave for the airport now?".
 
 ## Install
 

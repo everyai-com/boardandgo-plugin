@@ -3,6 +3,6 @@
   "description": "BoardAndGo: real-time flight tools for Claude.",
   "owner": { "name": "Every AI" },
   "plugins": [
-    { "name": "boardandgo", "source": "./", "description": "Real-time flight answers: live position, gate and delay, airport weather, departures, disruption news, when to leave." }
+    { "name": "boardandgo", "source": "./", "description": "Real-time flight answers: live position, gate and delay, airport weather, departures, when to leave." }
   ]
 }
