@@ -14,4 +14,4 @@ The plugin connects the `boardandgo` MCP server for you (one-click OAuth approve
 4. **Weather** → `airport_weather`; explain the flight category (VFR/MVFR/IFR/LIFR) in plain words.
 5. **Live updates** → `watch_flight` returns a WebSocket URL for apps; in chat, re-poll `track_flight` instead.
 
-Attribute positions to adsb.lol/adsb.fi and weather to NOAA aviationweather.gov.
+Attribute positions to the open ADS-B network named in each result's source field, and weather to NOAA's Aviation Weather Center.
